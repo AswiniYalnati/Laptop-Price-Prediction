@@ -1,4 +1,4 @@
-# 💻 Laptop Price Prediction
+#  Laptop Price Prediction
 
 A Machine Learning project that predicts the estimated price of a laptop based on its technical specifications such as brand, laptop type, RAM, weight, touchscreen, IPS display, screen size, screen resolution, CPU, GPU, storage, and operating system.
 
@@ -6,7 +6,7 @@ The trained model is integrated into a **Streamlit web application**, allowing u
 
 ---
 
-## 📌 Project Overview
+##  Project Overview
 
 Laptop prices vary depending on several hardware and software specifications. This project uses Machine Learning to identify the relationship between these specifications and laptop prices.
 
@@ -16,13 +16,13 @@ The project covers the complete Machine Learning workflow:
 
 ---
 
-## 🎯 Objective
+##  Objective
 
 The main objective of this project is to build a Machine Learning regression model that can estimate the price of a laptop based on its specifications.
 
 ---
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 ### Programming Language
 
@@ -47,7 +47,7 @@ The main objective of this project is to build a Machine Learning regression mod
 
 ---
 
-## 📊 Dataset
+##  Dataset
 
 The project uses a laptop specifications dataset containing information such as:
 
@@ -71,11 +71,11 @@ laptop_data.csv
 
 ---
 
-## ⚙️ Data Preprocessing
+##  Data Preprocessing
 
 Several preprocessing and feature-engineering techniques were performed on the dataset.
 
-### 🔹 RAM
+###  RAM
 
 The `Ram` column was cleaned by removing the `GB` unit and converting the values into numerical form.
 
@@ -86,7 +86,7 @@ Example:
 16GB → 16
 ```
 
-### 🔹 Weight
+###  Weight
 
 The `Weight` column was converted into numerical values by removing the `kg` unit.
 
@@ -96,7 +96,7 @@ Example:
 2.5kg → 2.5
 ```
 
-### 🔹 CPU Brand
+###  CPU Brand
 
 The CPU information was processed to extract the CPU brand.
 
@@ -107,11 +107,11 @@ Intel Core i5 → Intel
 AMD Ryzen 5 → AMD
 ```
 
-### 🔹 GPU Brand
+###  GPU Brand
 
 The GPU information was processed similarly to extract the GPU brand.
 
-### 🔹 Screen Resolution
+###  Screen Resolution
 
 The screen resolution was separated into horizontal and vertical resolutions.
 
@@ -124,13 +124,13 @@ X Resolution = 1920
 Y Resolution = 1080
 ```
 
-### 🔹 PPI Feature
+###  PPI Feature
 
 A new **Pixels Per Inch (PPI)** feature was created using screen resolution and screen size.
 
 PPI provides information about the pixel density of the laptop display.
 
-### 🔹 Storage
+###  Storage
 
 The `Memory` column was processed to separate different storage types.
 
@@ -154,7 +154,7 @@ Separate features were created for:
 * Hybrid
 * Flash Storage
 
-### 🔹 Touchscreen and IPS Display
+###  Touchscreen and IPS Display
 
 These categorical features were converted into binary values:
 
@@ -165,7 +165,7 @@ No  → 0
 
 ---
 
-## 🤖 Machine Learning
+##  Machine Learning
 
 The project uses a Machine Learning regression approach to predict laptop prices.
 
@@ -181,7 +181,7 @@ pipe.pkl
 
 ---
 
-## 📈 Model Evaluation
+##  Model Evaluation
 
 The trained model is evaluated using regression metrics such as:
 
@@ -192,7 +192,7 @@ These metrics help measure how accurately the model predicts laptop prices.
 
 ---
 
-## 🌐 Streamlit Web Application
+##  Streamlit Web Application
 
 The trained model is deployed using **Streamlit**.
 
@@ -226,7 +226,7 @@ the application processes the inputs and displays the estimated laptop price.
 
 ---
 
-## 🔄 Application Workflow
+##  Application Workflow
 
 ```text
 User enters laptop specifications
@@ -246,7 +246,7 @@ User enters laptop specifications
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```text
 Laptop-Price-Prediction/
@@ -272,7 +272,7 @@ Laptop-Price-Prediction/
 
 ---
 
-## 🚀 How to Run the Project
+##  How to Run the Project
 
 ### 1. Clone the Repository
 
@@ -310,7 +310,7 @@ Open it in your browser to use the application.
 
 ---
 
-## 🖥️ Application
+##  Application
 
 The Streamlit application provides an easy-to-use interface for entering laptop specifications and predicting the estimated price.
 
@@ -336,22 +336,22 @@ The application then generates the estimated laptop price.
 
 ---
 
-## ✨ Key Features
+##  Key Features
 
-* 📊 Exploratory Data Analysis
-* 🧹 Data Cleaning
-* 🔧 Feature Engineering
-* 🖥️ PPI Calculation
-* 💾 HDD/SSD Storage Extraction
-* 🔢 Categorical Feature Encoding
-* 🤖 Machine Learning Regression
-* 📈 Model Evaluation
-* 💻 Interactive Streamlit Interface
-* 📦 Saved Machine Learning Pipeline
+*  Exploratory Data Analysis
+*  Data Cleaning
+*  Feature Engineering
+*  PPI Calculation
+*  HDD/SSD Storage Extraction
+*  Categorical Feature Encoding
+*  Machine Learning Regression
+*  Model Evaluation
+*  Interactive Streamlit Interface
+*  Saved Machine Learning Pipeline
 
 ---
 
-## 🎓 Learning Outcomes
+##  Learning Outcomes
 
 Through this project, I gained practical experience in:
 
@@ -367,7 +367,7 @@ Through this project, I gained practical experience in:
 
 ---
 
-## 🔮 Future Improvements
+##  Future Improvements
 
 Possible improvements include:
 
